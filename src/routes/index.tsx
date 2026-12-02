@@ -1,23 +1,35 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { HomeHero } from "@/components/home-hero";
+import { AboutSection } from "@/components/about-section";
+import { TeamSection } from "@/components/team-section";
+import { ServicesSection } from "@/components/services-section";
+import { WorkSection } from "@/components/work-section";
+import { WhySection } from "@/components/why-section";
+import { ProcessSection } from "@/components/process-section";
+import { PricingSection } from "@/components/pricing-section";
+import { ContactSection } from "@/components/contact-section";
+import { pageMetadata } from "@/lib/metadata";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => pageMetadata(
+    "NEXT WEB | Digital Development Agency",
+    "NEXT WEB creates standout business websites, web applications, e-commerce and custom digital experiences. Projects start from $199.",
+  ),
+  component: HomePage,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function HomePage() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="page-enter">
+      <HomeHero />
+      <AboutSection />
+      <TeamSection />
+      <ServicesSection />
+      <WorkSection />
+      <WhySection />
+      <ProcessSection />
+      <PricingSection />
+      <ContactSection />
+    </main>
   );
 }

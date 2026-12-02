@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep NEXT WEB portfolio, team, service and pricing content in `src/data/` rather than visual components so non-design updates stay centralized and reusable.
+- Use TanStack server functions for app-internal work and Lovable Cloud for persisted enquiries; do not introduce another backend or router.
