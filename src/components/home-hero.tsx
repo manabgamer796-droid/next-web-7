@@ -1,67 +1,78 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowDownRight, ArrowUpRight, Asterisk, Code2, Sparkles } from "lucide-react";
-import founderImage from "@/assets/manab-suttradhar.webp.asset.json";
-import qorviImage from "@/assets/qorvi.webp.asset.json";
-import studioImage from "@/assets/studio-office.webp.asset.json";
+import { ArrowDownRight, ArrowUpRight, Braces, Check, Code2, Layers3, Sparkles } from "lucide-react";
+
+const heroServices = ["WEBSITE DESIGN", "WEB DEVELOPMENT", "CUSTOM DIGITAL EXPERIENCES"];
 
 export function HomeHero() {
   return (
-    <section className="hero-surface">
-      <div className="decorative-grid pointer-events-none absolute inset-0 opacity-55" aria-hidden="true" />
-      <div className="pointer-events-none absolute -left-20 top-36 size-56 rounded-full bg-tangerine/20 blur-3xl" aria-hidden="true" />
-      <div className="site-container relative grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-6 lg:py-16">
+    <section className="home-hero">
+      <div className="home-hero-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+      <div className="home-hero-glow pointer-events-none absolute -left-40 top-1/4 size-[32rem] rounded-full" aria-hidden="true" />
+      <div className="home-hero-glow home-hero-glow-secondary pointer-events-none absolute -right-40 -top-40 size-[38rem] rounded-full" aria-hidden="true" />
+
+      <div className="site-container relative grid items-center gap-14 py-16 md:py-24 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[1.04fr_0.96fr] lg:gap-12 lg:py-20">
         <div className="relative z-10 hero-enter">
-          <p className="eyebrow text-electric"><span className="eyebrow-dot" />INDEPENDENT DIGITAL DEVELOPMENT AGENCY</p>
-          <h1 className="display-title mt-7 text-[clamp(3.25rem,7.8vw,7.1rem)]">
+          <p className="eyebrow text-on-dark-muted"><span className="eyebrow-dot" />INDEPENDENT WEB DESIGN &amp; DEVELOPMENT AGENCY</p>
+          <h1 className="display-title mt-7 text-[clamp(3.5rem,7.2vw,7rem)] text-on-dark">
             <span className="block">YOUR NEXT</span>
             <span className="block">WEBSITE.</span>
-            <span className="mt-2 block text-brand">BUILT TO</span>
-            <span className="block text-brand">STAND OUT.</span>
+            <span className="mt-2 block text-brand-hero">BUILT TO</span>
+            <span className="block text-brand-hero">STAND OUT.</span>
           </h1>
-          <p className="mt-7 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">From bold business websites to powerful web applications, we create digital experiences that help ambitious brands move forward.</p>
+          <p className="mt-7 max-w-xl text-base leading-8 text-on-dark-muted sm:text-lg">We design and develop distinctive websites, web applications and digital experiences that move ambitious ideas forward.</p>
+
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
-            <Link to="/work" className="btn btn-primary">Explore our work <ArrowDownRight size={17} /></Link>
-            <Link to="/contact" className="btn btn-outline">Start a project <ArrowUpRight size={17} /></Link>
+            <Link to="/work" className="btn btn-light">Explore our work <ArrowDownRight size={17} /></Link>
+            <Link to="/contact" className="btn btn-outline-dark">Start a project <ArrowUpRight size={17} /></Link>
           </div>
-          <div className="mt-9 flex max-w-xl items-center gap-4 border-t border-border pt-6">
-            <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-tangerine text-ink"><Asterisk size={25} /></div>
-            <div>
-              <p className="font-display text-lg font-bold tracking-[-0.02em]">PROJECTS START FROM <span className="text-electric">$199</span></p>
-              <p className="mt-1 text-xs leading-5 text-muted-foreground">Final pricing depends on your project requirements.</p>
+
+          <div className="hero-price-card mt-9 max-w-xl">
+            <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-tangerine text-ink"><Sparkles size={22} /></div>
+            <div className="min-w-0 flex-1">
+              <p className="text-[0.65rem] font-bold uppercase tracking-[0.16em] text-on-dark-muted">Projects start from</p>
+              <p className="mt-1 font-display text-2xl font-bold tracking-[-0.04em] text-on-dark"><span className="mr-1 text-sm tracking-normal text-tangerine">AED</span>199</p>
             </div>
+            <p className="max-w-[12rem] text-xs leading-5 text-on-dark-muted sm:text-right">A clear starting point. Your final quote follows your requirements.</p>
           </div>
         </div>
 
-        <div className="relative mx-auto min-h-[29rem] w-full max-w-[35rem] hero-enter-late sm:min-h-[35rem] lg:min-h-[39rem]">
-          <div className="absolute left-[4%] top-[7%] hidden h-40 w-48 rotate-[-8deg] overflow-hidden rounded-[2rem] border-4 border-card shadow-xl sm:block">
-            <img src={studioImage.url} alt="Modern creative working environment" className="editorial-image" fetchPriority="high" />
-          </div>
-          <div className="absolute right-[7%] top-0 aspect-square w-48 sm:w-60 lg:w-64">
-            <div className="portrait-ring" aria-hidden="true" />
-            <div className="portrait-ring portrait-ring-secondary" aria-hidden="true" />
-            <div className="absolute inset-0 overflow-hidden rounded-full border-[6px] border-card bg-lavender shadow-2xl">
-              <img src={founderImage.url} alt="Manab Suttradhar, founder and owner of NEXT WEB" className="h-full w-full object-cover object-center" fetchPriority="high" />
+        <div className="relative mx-auto w-full max-w-[37rem] hero-enter-late lg:mx-0 lg:justify-self-end" aria-hidden="true">
+          <div className="hero-orbit" />
+          <div className="hero-interface">
+            <div className="hero-browser-bar">
+              <div className="flex gap-1.5"><span className="size-2 rounded-full bg-coral" /><span className="size-2 rounded-full bg-tangerine" /><span className="size-2 rounded-full bg-mint" /></div>
+              <span className="text-[0.56rem] font-bold uppercase tracking-[0.18em] text-on-dark-muted">NEXT WEB / DIGITAL CANVAS</span>
+              <Braces size={15} className="text-tangerine" />
             </div>
-            <div className="floating-chip absolute -right-3 top-[18%] flex items-center gap-2 px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.09em] text-foreground sm:-right-8">
-              <Sparkles size={14} className="text-violet" /> Founder-led
+            <div className="hero-interface-body">
+              <div className="flex items-center justify-between gap-4">
+                <span className="font-display text-sm font-extrabold tracking-[-0.04em] text-on-dark">NEXT <span className="text-coral">WEB.</span></span>
+                <span className="rounded-full border border-on-dark/15 px-3 py-1.5 text-[0.52rem] font-bold uppercase tracking-[0.13em] text-on-dark-muted">Design × Develop</span>
+              </div>
+              <div className="relative mt-9 min-h-[17rem] sm:min-h-[20rem]">
+                <p className="eyebrow text-[0.56rem] text-tangerine">IDEAS INTO INTERFACES</p>
+                <p className="relative z-10 mt-4 font-display text-[clamp(2.7rem,5vw,4.6rem)] font-bold leading-[0.88] tracking-[-0.065em] text-on-dark">WE MAKE<br />THE WEB<br /><span className="text-tangerine">FEEL NEW.</span></p>
+                <div className="hero-orb"><div className="hero-orb-inner" /></div>
+                <div className="hero-pointer"><Sparkles size={15} /></div>
+              </div>
+              <div className="mt-7 grid gap-2.5">
+                {heroServices.map((service, index) => (
+                  <div key={service} className="hero-service-row">
+                    <span className="flex items-center gap-3"><span className="text-[0.58rem] font-bold text-tangerine">0{index + 1}</span>{service}</span>
+                    <Check size={14} className="text-mint" />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
-          <div className="absolute bottom-[4%] left-0 w-[88%] rotate-[-4deg] rounded-[1.6rem] border border-card/70 bg-card p-2.5 shadow-2xl sm:bottom-[6%] sm:p-3">
-            <div className="mb-2.5 flex items-center justify-between px-2 pt-1">
-              <div className="flex gap-1.5" aria-hidden="true"><span className="size-2 rounded-full bg-coral" /><span className="size-2 rounded-full bg-tangerine" /><span className="size-2 rounded-full bg-mint" /></div>
-              <span className="text-[0.58rem] font-bold uppercase tracking-[0.16em] text-muted-foreground">Selected digital experience</span>
-            </div>
-            <div className="aspect-[1.55] overflow-hidden rounded-[1rem] bg-night">
-              <img src={qorviImage.url} alt="QORVI website project preview" className="h-full w-full object-cover object-top" fetchPriority="high" />
-            </div>
+          <div className="floating-chip absolute -top-4 left-8 flex items-center gap-2 px-3.5 py-2.5 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-foreground">
+            <Layers3 size={15} className="text-violet" /> Thoughtful design
           </div>
-
-          <div className="floating-chip absolute bottom-[1%] right-0 flex items-center gap-3 rounded-2xl px-4 py-3 sm:bottom-[2%] sm:right-[2%]">
+          <div className="floating-chip floating-chip-delayed absolute -bottom-1 right-0 flex items-center gap-3 rounded-2xl px-4 py-3 text-foreground sm:-right-5">
             <span className="flex size-9 items-center justify-center rounded-xl bg-electric text-primary-foreground"><Code2 size={18} /></span>
-            <div><p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-muted-foreground">Design + code</p><p className="mt-0.5 text-xs font-semibold">Made for what’s next</p></div>
+            <div><p className="text-[0.58rem] font-bold uppercase tracking-[0.12em] text-muted-foreground">Design + code</p><p className="mt-0.5 text-xs font-semibold">One creative partnership</p></div>
           </div>
-          <p className="absolute right-0 top-[48%] max-w-[9rem] text-right text-[0.65rem] font-semibold uppercase leading-5 tracking-[0.1em] text-muted-foreground sm:right-[1%]">Manab Suttradhar<br /><span className="text-violet">Founder & owner</span></p>
         </div>
       </div>
     </section>

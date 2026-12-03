@@ -16,7 +16,7 @@ export function PricingSection() {
               <article className={cn("price-card", plan.popular && "price-card-popular")}>
                 {plan.popular && <span className="absolute right-5 top-5 rounded-full bg-tangerine px-3 py-1.5 text-[0.6rem] font-bold uppercase tracking-[0.1em] text-ink">Most popular</span>}
                 <p className={cn("eyebrow", plan.popular ? "text-primary-foreground" : "text-electric")}>{plan.name}</p>
-                <p className="mt-8 font-display text-4xl font-bold tracking-[-0.05em]">{plan.price}</p>
+                <p className="mt-8 font-display text-[clamp(1.75rem,2.3vw,2.3rem)] font-bold leading-tight tracking-[-0.05em]">{plan.price}</p>
                 <p className={cn("mt-5 text-sm leading-7", plan.popular ? "text-primary-foreground/80" : "text-muted-foreground")}>{plan.description}</p>
                 <div className={cn("my-6 border-t", plan.popular ? "border-primary-foreground/20" : "border-border")} />
                 <p className={cn("flex items-start gap-2 text-xs leading-5", plan.popular ? "text-primary-foreground/80" : "text-muted-foreground")}><Check size={15} className="mt-0.5 shrink-0" />Scope agreed before work begins</p>

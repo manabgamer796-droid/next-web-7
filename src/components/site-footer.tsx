@@ -27,15 +27,17 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <p className="eyebrow text-on-dark-muted">FOUNDER</p>
-            <p className="mt-5 font-display text-xl font-semibold text-on-dark">MANAB SUTTRADHAR</p>
-            <a href="mailto:manabsuttradhar@gmail.com" className="mt-4 inline-flex items-center gap-2 break-all text-sm text-on-dark-muted transition-colors hover:text-tangerine"><Mail size={16} />manabsuttradhar@gmail.com</a>
-            <Link to="/contact" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-on-dark hover:text-tangerine">Start a conversation <ArrowUpRight size={16} /></Link>
+            <p className="eyebrow text-on-dark-muted">CONTACT</p>
+            <p className="mt-5 font-display text-xl font-semibold text-on-dark">LET’S MAKE YOUR NEXT MOVE.</p>
+            <div className="mt-5 flex flex-col items-start gap-5">
+              <a href="mailto:manabsuttradhar@gmail.com" className="inline-flex items-center gap-2 break-all text-sm text-on-dark-muted transition-colors hover:text-tangerine"><Mail size={16} />manabsuttradhar@gmail.com</a>
+              <Link to="/contact" className="inline-flex items-center gap-2 text-sm font-semibold text-on-dark hover:text-tangerine">Start a conversation <ArrowUpRight size={16} /></Link>
+            </div>
           </div>
         </div>
-        <div className="flex flex-col gap-4 pt-7 text-xs leading-6 text-on-dark-muted md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-3 pt-7 text-xs leading-6 text-on-dark-muted sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 NEXT WEB. All rights reserved.</p>
-          <p className="font-semibold tracking-[0.08em] text-on-dark">DEVELOPED BY MANAB SUTTRADHAR — OWNER OF NEXT WEB</p>
+          <p>Independent digital development agency.</p>
         </div>
       </div>
     </footer>

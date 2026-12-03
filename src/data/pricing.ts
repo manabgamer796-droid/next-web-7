@@ -9,19 +9,19 @@ export type PricingPlan = {
 export const pricingPlans: PricingPlan[] = [
   {
     name: "LANDING PAGE",
-    price: "$199–$299",
+    price: "AED 199–299",
     description: "A focused page for a business, campaign, launch or focused online presence.",
     popular: false,
   },
   {
     name: "BUSINESS WEBSITE",
-    price: "$399–$699",
+    price: "AED 399–699",
     description: "A professional multi-page website designed to present your business clearly and build trust.",
     popular: true,
   },
   {
     name: "PREMIUM WEBSITE",
-    price: "$799–$1,499",
+    price: "AED 799–1,499",
     description: "A more tailored digital experience with a broader scope and carefully crafted interactions.",
     popular: false,
   },

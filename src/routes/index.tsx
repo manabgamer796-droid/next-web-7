@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const Route = createFileRoute("/")({
   head: () => pageMetadata(
     "NEXT WEB | Digital Development Agency",
-    "NEXT WEB creates standout business websites, web applications, e-commerce and custom digital experiences. Projects start from $199.",
+    "NEXT WEB creates standout business websites, web applications, e-commerce and custom digital experiences. Projects start from AED 199.",
   ),
   component: HomePage,
 });

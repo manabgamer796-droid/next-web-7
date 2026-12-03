@@ -6,7 +6,7 @@ import { ContactSection } from "@/components/contact-section";
 import { pageMetadata } from "@/lib/metadata";
 
 export const Route = createFileRoute("/pricing")({
-  head: () => pageMetadata("Website Pricing From $199 | NEXT WEB", "Explore NEXT WEB website price ranges, from $199 landing pages to custom quotations for advanced digital projects."),
+  head: () => pageMetadata("Website Pricing From AED 199 | NEXT WEB", "Explore NEXT WEB website price ranges, from AED 199 landing pages to custom quotations for advanced digital projects."),
   component: PricingPage,
 });
 

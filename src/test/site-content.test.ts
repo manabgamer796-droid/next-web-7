@@ -4,14 +4,14 @@ import { projects, visibleProjects } from "@/data/projects";
 import { enquirySchema } from "@/lib/enquiry-schema";
 
 describe("NEXT WEB pricing", () => {
-  it("keeps landing pages at $199–$299", () => {
-    expect(pricingPlans.find((plan) => plan.name === "LANDING PAGE")?.price).toBe("$199–$299");
+  it("keeps landing pages at AED 199–299", () => {
+    expect(pricingPlans.find((plan) => plan.name === "LANDING PAGE")?.price).toBe("AED 199–299");
   });
-  it("keeps business websites at $399–$699", () => {
-    expect(pricingPlans.find((plan) => plan.name === "BUSINESS WEBSITE")?.price).toBe("$399–$699");
+  it("keeps business websites at AED 399–699", () => {
+    expect(pricingPlans.find((plan) => plan.name === "BUSINESS WEBSITE")?.price).toBe("AED 399–699");
   });
-  it("keeps premium websites at $799–$1,499", () => {
-    expect(pricingPlans.find((plan) => plan.name === "PREMIUM WEBSITE")?.price).toBe("$799–$1,499");
+  it("keeps premium websites at AED 799–1,499", () => {
+    expect(pricingPlans.find((plan) => plan.name === "PREMIUM WEBSITE")?.price).toBe("AED 799–1,499");
   });
   it("uses a custom quotation for advanced custom work", () => {
     expect(pricingPlans.find((plan) => plan.name === "ADVANCED CUSTOM")?.price).toBe("Custom quotation");

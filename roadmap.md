@@ -1,10 +1,10 @@
-# NEXT WEB build
+# NEXT WEB upgrade
 
-- [ ] Establish the colourful NEXT WEB design system, logo, navigation, and shared footer.
-- [ ] Prepare founder, photography, and six verified project screenshots as optimized assets.
-- [ ] Build the complete responsive home page with hero, about, team, services, work, approach, process, pricing, and contact.
-- [ ] Add distinct services, work, about, pricing, and contact pages with unique metadata.
-- [ ] Centralize editable project and team data; add reusable project cards.
-- [ ] Add a validated enquiry experience with safe submission and clear feedback.
-- [ ] Test project links, navigation, validation, responsiveness, accessibility, animations, and console health.
-- [ ] Verify the final build, commit the changes, and report anything not verified.
+- [x] Rebuild the opening hero around NEXT WEB services, with AED 199 and no dominant portfolio project.
+- [x] Replace office, collaboration and generic stock visuals with web-focused interface compositions.
+- [x] Create a prominent responsive founder feature for Manab Suttradhar.
+- [x] Remove the personal developer credit while retaining agency footer navigation and contact details.
+- [x] Refine section layouts, cards, buttons, motion and responsive behavior across the site.
+- [x] Update pricing and metadata to the confirmed AED direction without changing project links or enquiry behavior.
+- [x] Run content, routing and enquiry tests; verify the main flow and layouts in the preview.
+- [x] Commit the completed upgrade.
