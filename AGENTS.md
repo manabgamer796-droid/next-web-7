@@ -31,3 +31,6 @@ use the editor.
 
 - Keep NEXT WEB portfolio, team, service and pricing content in `src/data/` rather than visual components so non-design updates stay centralized and reusable.
 - Use TanStack server functions for app-internal work and Lovable Cloud for persisted enquiries; do not introduce another backend or router.
+
+- Service films use optimized loops of current real website captures, with visibility-driven playback and reduced-motion poster fallback to keep media accurate and lightweight.
+- Portfolio cards open accessible image previews with uncropped 16:9 captures and preserve the original external project URL in each preview.

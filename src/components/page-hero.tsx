@@ -10,7 +10,6 @@ export function PageHero({ eyebrow, title, accent, description, children }: {
   return (
     <section className="hero-surface border-b border-border">
       <div className="decorative-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
-      <div className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-violet/15 blur-3xl" aria-hidden="true" />
       <div className="pointer-events-none absolute bottom-0 right-[16%] h-1 w-40 rounded-full bg-gradient-to-r from-electric via-violet to-coral" aria-hidden="true" />
       <div className="site-container relative py-20 md:py-28">
         <div className="max-w-5xl page-enter">

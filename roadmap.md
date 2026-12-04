@@ -1,10 +1,9 @@
-# NEXT WEB upgrade
+# NEXT WEB final quality upgrade
 
-- [x] Rebuild the opening hero around NEXT WEB services, with AED 199 and no dominant portfolio project.
-- [x] Replace office, collaboration and generic stock visuals with web-focused interface compositions.
-- [x] Create a prominent responsive founder feature for Manab Suttradhar.
-- [x] Remove the personal developer credit while retaining agency footer navigation and contact details.
-- [x] Refine section layouts, cards, buttons, motion and responsive behavior across the site.
-- [x] Update pricing and metadata to the confirmed AED direction without changing project links or enquiry behavior.
-- [x] Run content, routing and enquiry tests; verify the main flow and layouts in the preview.
-- [x] Commit the completed upgrade.
+- [ ] Replace AED labels with $ without changing any numeric price or package.
+- [ ] Refresh and inspect all six live project screenshots.
+- [ ] Give every service consistent visuals and visibility-controlled video.
+- [ ] Improve image framing, typography, motion and responsive layouts.
+- [ ] Update founder identity; replace photo when supplied (blocked: IMG_8304.jpeg reply received; checking for attached file).
+- [ ] Verify navigation, assets, videos, enquiry submission and tests.
+- [ ] Commit the completed changes.

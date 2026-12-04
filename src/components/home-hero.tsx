@@ -7,18 +7,12 @@ export function HomeHero() {
   return (
     <section className="home-hero">
       <div className="home-hero-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-      <div className="home-hero-glow pointer-events-none absolute -left-40 top-1/4 size-[32rem] rounded-full" aria-hidden="true" />
-      <div className="home-hero-glow home-hero-glow-secondary pointer-events-none absolute -right-40 -top-40 size-[38rem] rounded-full" aria-hidden="true" />
 
-      <div className="site-container relative grid items-center gap-14 py-16 md:py-24 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[1.04fr_0.96fr] lg:gap-12 lg:py-20">
+      <div className="site-container relative grid items-center gap-14 py-14 md:py-16 lg:grid-cols-[1.04fr_0.96fr] lg:gap-12 lg:py-16">
         <div className="relative z-10 hero-enter">
           <p className="eyebrow text-on-dark-muted"><span className="eyebrow-dot" />INDEPENDENT WEB DESIGN &amp; DEVELOPMENT AGENCY</p>
-          <h1 className="display-title mt-7 text-[clamp(3.5rem,7.2vw,7rem)] text-on-dark">
-            <span className="block">YOUR NEXT</span>
-            <span className="block">WEBSITE.</span>
-            <span className="mt-2 block text-brand-hero">BUILT TO</span>
-            <span className="block text-brand-hero">STAND OUT.</span>
-          </h1>
+          <h1 className="display-title mt-7 text-6xl text-on-dark sm:text-7xl lg:text-8xl">NEXT <span className="text-tangerine">WEB.</span></h1>
+          <p className="mt-6 font-display text-3xl font-semibold leading-tight text-on-dark sm:text-4xl">Your next website.<br />Built to stand out.</p>
           <p className="mt-7 max-w-xl text-base leading-8 text-on-dark-muted sm:text-lg">We design and develop distinctive websites, web applications and digital experiences that move ambitious ideas forward.</p>
 
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
@@ -29,8 +23,7 @@ export function HomeHero() {
           <div className="hero-price-card mt-9 max-w-xl">
             <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-tangerine text-ink"><Sparkles size={22} /></div>
             <div className="min-w-0 flex-1">
-              <p className="text-[0.65rem] font-bold uppercase tracking-[0.16em] text-on-dark-muted">Projects start from</p>
-              <p className="mt-1 font-display text-2xl font-bold tracking-[-0.04em] text-on-dark"><span className="mr-1 text-sm tracking-normal text-tangerine">AED</span>199</p>
+              <p className="text-sm leading-6 text-on-dark">Your first website starts at just <strong className="font-display text-2xl text-tangerine">$199.</strong></p>
             </div>
             <p className="max-w-[12rem] text-xs leading-5 text-on-dark-muted sm:text-right">A clear starting point. Your final quote follows your requirements.</p>
           </div>
@@ -51,8 +44,8 @@ export function HomeHero() {
               </div>
               <div className="relative mt-9 min-h-[17rem] sm:min-h-[20rem]">
                 <p className="eyebrow text-[0.56rem] text-tangerine">IDEAS INTO INTERFACES</p>
-                <p className="relative z-10 mt-4 font-display text-[clamp(2.7rem,5vw,4.6rem)] font-bold leading-[0.88] tracking-[-0.065em] text-on-dark">WE MAKE<br />THE WEB<br /><span className="text-tangerine">FEEL NEW.</span></p>
-                <div className="hero-orb"><div className="hero-orb-inner" /></div>
+                <p className="relative z-10 mt-4 font-display text-4xl font-bold leading-tight text-on-dark sm:text-5xl">WE MAKE<br />THE WEB<br /><span className="text-tangerine">FEEL NEW.</span></p>
+                <div className="absolute bottom-0 right-0 grid grid-cols-3 gap-2" aria-hidden="true">{["bg-tangerine", "bg-coral", "bg-mint"].map((color) => <span key={color} className={`h-16 w-12 rounded-lg ${color}`} />)}</div>
                 <div className="hero-pointer"><Sparkles size={15} /></div>
               </div>
               <div className="mt-7 grid gap-2.5">

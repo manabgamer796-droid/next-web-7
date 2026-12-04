@@ -1,4 +1,4 @@
-import founderImage from "@/assets/manab-suttradhar.webp.asset.json";
+import founderImage from "@/assets/manab-founder-natural.jpeg.asset.json";
 
 export type TeamMember = {
   name: string;
@@ -13,7 +13,7 @@ export type TeamMember = {
 export const teamMembers: TeamMember[] = [
   {
     name: "MANAB SUTTRADHAR",
-    role: "FOUNDER & OWNER OF NEXT WEB",
+    role: "Founder of NEXT WEB",
     description: "Manab leads NEXT WEB with a focus on thoughtful design, clear communication and digital experiences shaped around each client’s requirements.",
     photo: founderImage.url,
     photoAlt: "Manab Suttradhar, founder and owner of NEXT WEB",

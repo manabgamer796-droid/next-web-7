@@ -1,9 +1,9 @@
-import qorviImage from "@/assets/qorvi.webp.asset.json";
-import mintMugImage from "@/assets/mint-mug.webp.asset.json";
-import farvyraImage from "@/assets/farvyra.webp.asset.json";
-import vyronImage from "@/assets/vyron-gaming-arena.webp.asset.json";
-import aureliaImage from "@/assets/aurelia-spaces-stories.webp.asset.json";
-import aureonImage from "@/assets/aureon-estates.webp.asset.json";
+import qorviImage from "@/assets/qorvi-current.webp.asset.json";
+import mintMugImage from "@/assets/mint-mug-current.webp.asset.json";
+import farvyraImage from "@/assets/farvyra-current.webp.asset.json";
+import vyronImage from "@/assets/vyron-gaming-arena-current.webp.asset.json";
+import aureliaImage from "@/assets/aurelia-spaces-stories-current.webp.asset.json";
+import aureonImage from "@/assets/aureon-estates-current.webp.asset.json";
 
 export type Project = {
   name: string;
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     category: "Productivity web application",
     description: "A calm digital workspace that brings plans, ideas and everyday priorities into one focused experience.",
     image: qorviImage.url,
-    imageAlt: "QORVI productivity website shown on a deep green interface",
+    imageAlt: "Current QORVI productivity website with its refined mint-green interface",
     url: "https://qorvi-playback-263.vercel.app/",
     displayOrder: 1,
     visible: true,

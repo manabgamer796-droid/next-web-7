@@ -12,8 +12,6 @@ const footerLinks = [
 export function SiteFooter() {
   return (
     <footer className="dark-section relative overflow-hidden">
-      <div className="pointer-events-none absolute -right-28 -top-28 size-80 rounded-full bg-violet/30 blur-3xl" aria-hidden="true" />
-      <div className="pointer-events-none absolute -bottom-24 left-1/4 size-64 rounded-full bg-electric/20 blur-3xl" aria-hidden="true" />
       <div className="site-container relative py-16 md:py-20">
         <div className="grid gap-12 border-b border-on-dark/15 pb-14 md:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_1fr]">
           <div>

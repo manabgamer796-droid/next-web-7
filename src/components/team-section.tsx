@@ -15,7 +15,6 @@ export function TeamSection() {
 
   return (
     <section className="founder-section dark-section section-space relative overflow-hidden">
-      <div className="founder-glow pointer-events-none absolute -right-40 -top-40 size-[38rem] rounded-full" aria-hidden="true" />
       <div className="decorative-grid pointer-events-none absolute inset-0 opacity-20" aria-hidden="true" />
       <div className="site-container relative">
         <div className="grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
@@ -33,7 +32,7 @@ export function TeamSection() {
 
           <Reveal>
             <p className="eyebrow text-tangerine"><span className="eyebrow-dot" />THE PERSON BEHIND NEXT WEB</p>
-            <h2 className="display-title mt-7 text-[clamp(3.2rem,6.4vw,6.6rem)] text-on-dark">
+            <h2 className="display-title mt-7 text-4xl text-on-dark sm:text-6xl lg:text-7xl">
               {founder.name.split(" ").map((part) => <span key={part} className="block">{part}</span>)}
             </h2>
             <p className="mt-6 font-display text-lg font-semibold uppercase tracking-[0.08em] text-tangerine sm:text-xl">{founder.role}</p>
