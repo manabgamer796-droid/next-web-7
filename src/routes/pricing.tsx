@@ -14,6 +14,7 @@ function PricingPage() {
   return <main className="page-enter">
     <PageHero eyebrow="PRICING" title="START CLEAR." accent="BUILD WITH CONFIDENCE." description="Straightforward starting ranges, followed by a project-specific scope and quotation based on what you actually need." />
     <PricingSection />
+    <PricingSection application />
     <ProcessSection />
     <ContactSection />
   </main>;

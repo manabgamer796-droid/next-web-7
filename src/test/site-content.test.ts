@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { pricingPlans } from "@/data/pricing";
+import { pricingPlans, webAppPlans } from "@/data/pricing";
 import { projects, visibleProjects } from "@/data/projects";
 import { enquirySchema } from "@/lib/enquiry-schema";
 
@@ -16,6 +16,13 @@ describe("NEXT WEB pricing", () => {
   it("uses a custom quotation for advanced custom work", () => {
     expect(pricingPlans.find((plan) => plan.name === "ADVANCED CUSTOM")?.price).toBe("Custom quotation");
   });
+});
+
+describe("Web app pricing is twice the website basis", () => {
+  it("doubles landing page basis to $398–598", () => { expect(webAppPlans[0]?.price).toBe("$398–598"); });
+  it("doubles business website basis to $798–1,398", () => { expect(webAppPlans[1]?.price).toBe("$798–1,398"); });
+  it("doubles premium website basis to $1,598–2,998", () => { expect(webAppPlans[2]?.price).toBe("$1,598–2,998"); });
+  it("does not invent an advanced custom app price", () => { expect(webAppPlans[3]?.price).toBe("Custom quotation"); });
 });
 
 describe("Selected work", () => {

@@ -13,7 +13,7 @@ export type TeamMember = {
 export const teamMembers: TeamMember[] = [
   {
     name: "MANAB SUTTRADHAR",
-    role: "Founder of NEXT WEB",
+    role: "Founder of NEXT WEB | Web Developer",
     description: "Manab leads NEXT WEB with a focus on thoughtful design, clear communication and digital experiences shaped around each client’s requirements.",
     photo: founderImage.url,
     photoAlt: "Manab Suttradhar, founder and owner of NEXT WEB",

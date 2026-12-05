@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HomeHero } from "@/components/home-hero";
-import { AboutSection } from "@/components/about-section";
+import { CompanySection, VisionSection } from "@/components/agency-sections";
+import { DevelopmentSection } from "@/components/development-section";
+import { DigitalUniverse } from "@/components/digital-universe";
 import { TeamSection } from "@/components/team-section";
-import { ServicesSection } from "@/components/services-section";
 import { WorkSection } from "@/components/work-section";
 import { WhySection } from "@/components/why-section";
 import { ProcessSection } from "@/components/process-section";
@@ -22,13 +23,15 @@ function HomePage() {
   return (
     <main className="page-enter">
       <HomeHero />
-      <AboutSection />
-      <TeamSection />
-      <ServicesSection />
+      <CompanySection />
+      <DevelopmentSection />
+      <DigitalUniverse />
+      <VisionSection />
       <WorkSection />
       <WhySection />
       <ProcessSection />
       <PricingSection />
+      <TeamSection />
       <ContactSection />
     </main>
   );

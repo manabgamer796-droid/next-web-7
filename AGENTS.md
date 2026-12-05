@@ -34,3 +34,6 @@ use the editor.
 
 - Service films use optimized loops of current real website captures, with visibility-driven playback and reduced-motion poster fallback to keep media accurate and lightweight.
 - Portfolio cards open accessible image previews with uncropped 16:9 captures and preserve the original external project URL in each preview.
+
+- Website and application development share data-driven page sections; application package ranges derive from numeric website ranges so the doubling rule cannot drift.
+- Company narrative, contact destinations and the six-stage approach live in src/data/agency.ts for consistent reuse across pages.

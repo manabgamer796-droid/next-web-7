@@ -12,8 +12,11 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DigitalUniverseRouteImport } from './routes/digital-universe'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as WebAppDevelopmentRouteImport } from './routes/web-app-development'
+import { Route as WebsiteDevelopmentRouteImport } from './routes/website-development'
 import { Route as WorkRouteImport } from './routes/work'
 
 const IndexRoute = IndexRouteImport.update({
@@ -31,6 +34,11 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DigitalUniverseRoute = DigitalUniverseRouteImport.update({
+  id: '/digital-universe',
+  path: '/digital-universe',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PricingRoute = PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -39,6 +47,16 @@ const PricingRoute = PricingRouteImport.update({
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebAppDevelopmentRoute = WebAppDevelopmentRouteImport.update({
+  id: '/web-app-development',
+  path: '/web-app-development',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsiteDevelopmentRoute = WebsiteDevelopmentRouteImport.update({
+  id: '/website-development',
+  path: '/website-development',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorkRoute = WorkRouteImport.update({
@@ -51,16 +69,22 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/digital-universe': typeof DigitalUniverseRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
+  '/web-app-development': typeof WebAppDevelopmentRoute
+  '/website-development': typeof WebsiteDevelopmentRoute
   '/work': typeof WorkRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/digital-universe': typeof DigitalUniverseRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
+  '/web-app-development': typeof WebAppDevelopmentRoute
+  '/website-development': typeof WebsiteDevelopmentRoute
   '/work': typeof WorkRoute
 }
 export interface FileRoutesById {
@@ -68,22 +92,46 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/digital-universe': typeof DigitalUniverseRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
+  '/web-app-development': typeof WebAppDevelopmentRoute
+  '/website-development': typeof WebsiteDevelopmentRoute
   '/work': typeof WorkRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/contact' | '/pricing' | '/services' | '/work'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/digital-universe'
+    | '/pricing'
+    | '/services'
+    | '/web-app-development'
+    | '/website-development'
+    | '/work'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/contact' | '/pricing' | '/services' | '/work'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/digital-universe'
+    | '/pricing'
+    | '/services'
+    | '/web-app-development'
+    | '/website-development'
+    | '/work'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/contact'
+    | '/digital-universe'
     | '/pricing'
     | '/services'
+    | '/web-app-development'
+    | '/website-development'
     | '/work'
   fileRoutesById: FileRoutesById
 }
@@ -91,8 +139,11 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
+  DigitalUniverseRoute: typeof DigitalUniverseRoute
   PricingRoute: typeof PricingRoute
   ServicesRoute: typeof ServicesRoute
+  WebAppDevelopmentRoute: typeof WebAppDevelopmentRoute
+  WebsiteDevelopmentRoute: typeof WebsiteDevelopmentRoute
   WorkRoute: typeof WorkRoute
 }
 
@@ -119,6 +170,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/digital-universe': {
+      id: '/digital-universe'
+      path: '/digital-universe'
+      fullPath: '/digital-universe'
+      preLoaderRoute: typeof DigitalUniverseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pricing': {
       id: '/pricing'
       path: '/pricing'
@@ -131,6 +189,20 @@ declare module '@tanstack/react-router' {
       path: '/services'
       fullPath: '/services'
       preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/web-app-development': {
+      id: '/web-app-development'
+      path: '/web-app-development'
+      fullPath: '/web-app-development'
+      preLoaderRoute: typeof WebAppDevelopmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/website-development': {
+      id: '/website-development'
+      path: '/website-development'
+      fullPath: '/website-development'
+      preLoaderRoute: typeof WebsiteDevelopmentRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/work': {
@@ -147,8 +219,11 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
+  DigitalUniverseRoute: DigitalUniverseRoute,
   PricingRoute: PricingRoute,
   ServicesRoute: ServicesRoute,
+  WebAppDevelopmentRoute: WebAppDevelopmentRoute,
+  WebsiteDevelopmentRoute: WebsiteDevelopmentRoute,
   WorkRoute: WorkRoute,
 }
 export const routeTree = rootRouteImport

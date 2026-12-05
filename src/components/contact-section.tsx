@@ -1,12 +1,12 @@
-import { ArrowUpRight, Mail } from "lucide-react";
+import { agency } from "@/data/agency";
+import { ArrowUpRight, Mail, Linkedin } from "lucide-react";
 import { ContactForm } from "./contact-form";
 import { Reveal } from "./reveal";
 
 export function ContactSection({ initialProject }: { initialProject?: string | undefined }) {
   return (
     <section className="section-space relative overflow-hidden bg-electric text-primary-foreground">
-      <div className="pointer-events-none absolute -left-24 bottom-0 size-80 rounded-full bg-violet/45 blur-3xl" aria-hidden="true" />
-      <div className="pointer-events-none absolute -right-20 top-10 size-72 rounded-full bg-coral/35 blur-3xl" aria-hidden="true" />
+      <div className="decorative-grid pointer-events-none absolute inset-0 opacity-20" aria-hidden="true" />
       <div className="site-container relative grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <Reveal>
           <p className="eyebrow text-primary-foreground/80"><span className="eyebrow-dot" />START A PROJECT</p>
@@ -15,6 +15,7 @@ export function ContactSection({ initialProject }: { initialProject?: string | u
           <div className="mt-9 border-t border-primary-foreground/20 pt-7">
             <p className="text-xs font-bold uppercase tracking-[0.13em] text-primary-foreground/65">Prefer email?</p>
             <a href="mailto:manabsuttradhar@gmail.com" className="mt-3 inline-flex max-w-full items-center gap-3 break-all font-display text-lg font-semibold hover:text-tangerine sm:text-xl"><Mail size={20} className="shrink-0" />manabsuttradhar@gmail.com<ArrowUpRight size={17} className="shrink-0" /></a>
+            <a href={agency.linkedin} target="_blank" rel="noopener noreferrer" className="mt-6 flex w-fit items-center gap-3 text-sm font-semibold hover:text-tangerine"><Linkedin size={19}/>Connect on LinkedIn <ArrowUpRight size={17}/></a>
           </div>
         </Reveal>
         <Reveal className="rounded-[2rem] bg-background p-6 text-foreground shadow-2xl sm:p-8 lg:p-10">

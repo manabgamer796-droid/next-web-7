@@ -1,9 +1,9 @@
-# NEXT WEB final quality upgrade
+# NEXT WEB ultimate transformation
 
-- [ ] Replace AED labels with $ without changing any numeric price or package.
-- [ ] Refresh and inspect all six live project screenshots.
-- [ ] Give every service consistent visuals and visibility-controlled video.
-- [ ] Improve image framing, typography, motion and responsive layouts.
-- [ ] Update founder identity; replace photo when supplied (blocked: IMG_8304.jpeg reply received; checking for attached file).
-- [ ] Verify navigation, assets, videos, enquiry submission and tests.
-- [ ] Commit the completed changes.
+- [ ] Refine the cinematic opening and create Digital Universe.
+- [ ] Expand company introduction, vision and mission.
+- [ ] Add distinct website and web app development pages with scoped packages.
+- [ ] Preserve website prices and double corresponding web app prices in USD; test each range.
+- [ ] Expand the six-stage process and place the unchanged founder portrait later.
+- [ ] Update navigation, footer, LinkedIn and contact presentation.
+- [ ] Verify pages, mobile/tablet/desktop, project previews and enquiry flow; save changes.
